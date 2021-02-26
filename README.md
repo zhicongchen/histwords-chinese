@@ -1,6 +1,6 @@
 # Word Embeddings for Historical Text
 
-Python scripts for [Individualism with Chinese characteristics? Discerning cultural shifts in China using 50 years of printed texts](https://osf.io/4phmk/) under the directory of /amp/:
+Python scripts for [Individualism with Chinese characteristics? Discerning cultural shifts in China using 50 years of printed texts](https://osf.io/4phmk/) under the directory of [/amp/](https://github.com/zhicongchen/histwords/tree/master/amp):
 
 `check_vocab_from_input.py` inputs a word list copied from dictionaries, checks each word's availability, and append this information to the wordlist information.
 

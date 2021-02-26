@@ -1,3 +1,10 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""
+@Author: Zhicong Chen
+@Email: zhicong.chen@my.cityu.edu.hk
+"""
+
 import pandas as pd
 import pickle
 from glob import glob
